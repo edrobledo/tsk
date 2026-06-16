@@ -9,23 +9,29 @@ Useful in terminal only environments like ssh sessions
 
 ```
 $ tsk add "This is a new task"
-$ ✨ [1] This is a new task
+✨ [1] This is a new task
 $ tsk add This is a new task too
-$ ✨ [2] This is a new task too
+✨ [2] This is a new task too
 ```
 No need for the explicit string "" argument
 
 List your task
-`$ tsk list`
 ```
+$ tsk list
 1 This is a new task       []
 2 This is a new task too   []
 ```
 
 Mark your task as done
-`$ tsk done 1`
+```
+$ tsk done 1
+1 This is a new task       [*]
+```
 
-
+Export your tasks to a csv file
+```
+$ tsk export file.csv
+```
 
 ### Instalation
 Make sure you have go installed an run the following command in your terminal
